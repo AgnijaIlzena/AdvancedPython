@@ -1,6 +1,10 @@
+import os
 import mysql.connector
+from dotenv import load_dotenv
 from logger_config import get_logger
 import sentry_sdk
+
+load_dotenv()
 
 logger = get_logger(__name__)
 
@@ -15,9 +19,7 @@ def get_connection():
     )
 
 sentry_sdk.init(
-    dsn="https://efdf6968d36b81646e0e9c3222df0c13@o4511615131385856.ingest.de.sentry.io/4511615222808656",
-    # Add data like request headers and IP for users,
-    # see https://docs.sentry.io/platforms/python/data-management/data-collected/ for more info
+    dsn=os.getenv("SENTRY_DSN"),
     send_default_pii=True,
 )
 
