@@ -1,0 +1,21 @@
+2026-06-23 15:26:42 [INFO] __main__ - Démarrage de l'application
+2026-06-23 15:26:42 [INFO] __main__ - Consultation de la liste des produits
+2026-06-23 15:26:42 [INFO] __main__ - Récupération de la liste des produits (11 produits)
+2026-06-23 15:26:42 [WARNING] __main__ - Stock faible détecté pour le produit 'Écran' (stock : 8)
+2026-06-23 15:26:42 [WARNING] __main__ - Stock faible détecté pour le produit 'Écran' (stock : 8)
+2026-06-23 15:26:42 [WARNING] __main__ - Stock faible détecté pour le produit 'Écran' (stock : 8)
+2026-06-23 15:26:42 [DEBUG] __main__ - Début de la recherche du produit avec id=2
+2026-06-23 15:26:42 [INFO] __main__ - Produit trouvé : {'id': 2, 'nom': 'Clavier', 'prix': Decimal('49.99'), 'stock': 10}
+2026-06-23 15:26:42 [DEBUG] __main__ - Début de la recherche du produit avec id=9999
+2026-06-23 15:26:42 [ERROR] __main__ - Produit introuvable pour id=9999
+2026-06-23 15:30:49 [INFO] __main__ - Démarrage de l'application
+2026-06-23 15:30:49 [INFO] __main__ - Consultation de la liste des produits
+2026-06-23 15:30:49 [INFO] __main__ - Récupération de la liste des produits (14 produits)
+2026-06-23 15:30:49 [WARNING] __main__ - Stock faible détecté pour le produit 'Écran' (stock : 8)
+2026-06-23 15:30:49 [WARNING] __main__ - Stock faible détecté pour le produit 'Écran' (stock : 8)
+2026-06-23 15:30:49 [WARNING] __main__ - Stock faible détecté pour le produit 'Écran' (stock : 8)
+2026-06-23 15:30:49 [WARNING] __main__ - Stock faible détecté pour le produit 'Écran' (stock : 8)
+2026-06-23 15:30:49 [DEBUG] __main__ - Début de la recherche du produit avec id=2
+2026-06-23 15:30:49 [INFO] __main__ - Produit trouvé : {'id': 2, 'nom': 'Clavier', 'prix': Decimal('49.99'), 'stock': 10}
+2026-06-23 15:30:49 [DEBUG] __main__ - Début de la recherche du produit avec id=9999
+2026-06-23 15:30:49 [ERROR] __main__ - Produit introuvable : aucun produit avec l'identifiant 9999 n'existe dans la base de données. Vérifiez que l'identifiant est correct et que le produit n'a pas été supprimé.
